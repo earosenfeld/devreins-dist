@@ -1,14 +1,16 @@
-# DevReins — Downloads
+# DevReins Downloads
 
-Self-hosted control plane for your AI coding agents. Run it on your dev box, watch and steer your agents from your phone.
+Phone cockpit for the AI coding agents on your own computer. The server runs on your dev box; you watch and steer your agents from your phone.
 
-## Install the server (macOS / Linux / WSL)
+Website and docs: https://devreins.ai
+
+## Install the server (macOS / Linux / Windows 11 via WSL2)
 
 ```
-curl -fsSL https://github.com/earosenfeld/devreins-dist/releases/latest/download/install.sh | bash
+curl -fsSL https://devreins.ai/install.sh | bash
 ```
 
-Requires Node.js 18+ (and Python 3 for the Terminal/Agent tiles). The installer prints a QR — open the DevReins app on your phone and scan it.
+No Node.js required; the installer brings its own runtime. When it finishes, run `devreins login`, enter the short code at https://app.devreins.ai/activate, then log in on your phone and pick your machine. On the same Wi-Fi you can scan the pairing QR instead.
 
 ## Verify your download
 
